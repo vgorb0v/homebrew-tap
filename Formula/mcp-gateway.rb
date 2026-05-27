@@ -1,9 +1,8 @@
 class McpGateway < Formula
   desc "Host-native macOS supervisor for lazy-started MCP servers"
   homepage "https://github.com/vgorb0v/mcp-gateway"
-  url "file:///opt/homebrew/Library/Taps/vgorb0v/homebrew-tap/Archives/mcp-gateway-0.1.0-dev-working.tar.gz"
-  version "0.1.0-dev"
-  sha256 "5d854f2a5d064a913df53b84c3ac00820b28d16b2dd3c8c56f332b74881bf676"
+  url "https://github.com/vgorb0v/mcp-gateway.git", branch: "main"
+  version "0.1.0"
   license "MIT"
   head "https://github.com/vgorb0v/mcp-gateway.git", branch: "main"
 
